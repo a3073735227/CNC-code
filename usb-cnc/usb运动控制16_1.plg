@@ -1,0 +1,35 @@
+<html>
+<body>
+<pre>
+<h1>Build Log</h1>
+<h3>
+--------------------Configuration: usb运动控制16_1 - Win32 Debug--------------------
+</h3>
+<h3>Command Lines</h3>
+Creating temporary file "C:\Users\ADMINI~1\AppData\Local\Temp\RSPC97D.tmp" with contents
+[
+/nologo /MLd /W3 /Gm /GX /ZI /Od /D "WIN32" /D "_DEBUG" /D "_WINDOWS" /D "_MBCS" /Fp"Debug/usb运动控制16_1.pch" /YX /Fo"Debug/" /Fd"Debug/" /FD /GZ /c 
+"Z:\余波\控制软件\16_2源码备1209FOR 阿门\usb运动控制16_2\usb运动控制16_1.cpp"
+]
+Creating command line "cl.exe @C:\Users\ADMINI~1\AppData\Local\Temp\RSPC97D.tmp" 
+Creating temporary file "C:\Users\ADMINI~1\AppData\Local\Temp\RSPC97E.tmp" with contents
+[
+zyUSBDev.lib opengl32.lib glu32.lib glaux.lib kernel32.lib user32.lib gdi32.lib winspool.lib comdlg32.lib advapi32.lib shell32.lib ole32.lib oleaut32.lib uuid.lib odbc32.lib odbccp32.lib /nologo /subsystem:windows /incremental:yes /pdb:"Debug/usb运动控制16_1.pdb" /debug /machine:I386 /out:"Debug/usb运动控制16_1.exe" /pdbtype:sept 
+".\Debug\usb运动控制16_1.obj"
+".\Debug\usb2_0运动控制13_7.res"
+]
+Creating command line "link.exe @C:\Users\ADMINI~1\AppData\Local\Temp\RSPC97E.tmp"
+<h3>Output Window</h3>
+Compiling...
+Command line warning D4028 : minimal rebuild failure, reverting to normal build
+usb运动控制16_1.cpp
+z:\余波\控制软件\16_2源码备1209for 阿门\usb运动控制16_2\usb运动控制16_1.cpp(0) : fatal error C1033: cannot open program database 'z:\余波\控制软件\16_2源码备1209for 阿门\usb运动控制16_2\debug\vc60.idb'
+执行 cl.exe 时出错.
+
+
+
+<h3>Results</h3>
+usb运动控制16_1.exe - 1 error(s), 0 warning(s)
+</pre>
+</body>
+</html>
